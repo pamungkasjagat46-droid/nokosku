@@ -1,0 +1,6 @@
+import { cancelNumber } from "@/lib/otpProvider";
+export async function POST(req:Request){
+  const { orderId } = await req.json();
+  const ok = await cancelNumber(orderId);
+  return Response.json({ success: ok, refund: ok });
+}
