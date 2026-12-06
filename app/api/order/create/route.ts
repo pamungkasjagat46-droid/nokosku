@@ -1,4 +1,4 @@
-import { getNumber } from "@/lib/otpProvider";
+import { getNumber } from "../../../../lib/otpProvider";
 export async function POST(req:Request){
   const { country, service } = await req.json();
   const order = await getNumber(country, service);
